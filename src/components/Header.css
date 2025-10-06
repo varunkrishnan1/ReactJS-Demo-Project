@@ -1,0 +1,36 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#section1 {
+  width: 350px;
+  height: 1000px;
+  background-color: black;
+  border-radius: 4px;
+}
+
+.button1 {
+font-family: "Comic Relief", system-ui;
+  background-color: white;
+  width: 220px;
+  height: 50px;
+  border-radius: 20px;
+  border: 2px solid black;
+  box-shadow: rgba(240, 46, 170, 0.4) -5px 5px,
+    rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px,
+    rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+}
+
+#head1{
+    font-family: "Comic Relief", system-ui;
+     box-shadow: rgba(240, 46, 170, 0.4) -5px 5px,
+    rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px,
+    rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+}
+
+.button1:hover{
+    background-color: pink;
+    color: white;
+}
